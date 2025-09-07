@@ -1,0 +1,50 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "run",
+      "type": "shell",
+      "command": "cabal",
+      "args": [
+        "run",
+      ],
+      "group": "build",
+      "presentation": {
+        "clear": true,
+        "focus": false,
+        "reveal": "always",
+      },
+      "problemMatcher": [],
+    },
+    {
+      "label": "build",
+      "type": "shell",
+      "command": "cabal",
+      "args": [
+        "build",
+      ],
+      "group": "build",
+      "presentation": {
+        "clear": true,
+        "focus": false,
+        "reveal": "always",
+      },
+      "problemMatcher": [],
+    },
+    {
+      "label": "test",
+      "type": "shell",
+      "command": "cabal",
+      "args": [
+        "test",
+      ],
+      "group": "test",
+      "presentation": {
+        "clear": true,
+        "focus": false,
+        "reveal": "always",
+      },
+      "problemMatcher": [],
+    },
+  ],
+}

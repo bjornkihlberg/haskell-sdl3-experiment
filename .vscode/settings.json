@@ -1,0 +1,7 @@
+{
+  "files.exclude": {
+    "**/dist-newstyle": true
+  },
+  "haskell.formattingProvider": "fourmolu",
+  "haskell.serverExecutablePath": "haskell-language-server",
+}
